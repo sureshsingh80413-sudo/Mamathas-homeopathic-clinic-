@@ -35,7 +35,7 @@ export default function Hero() {
 
           <div className="mx-auto mt-8 max-w-sm">
             <img
-              src="/doctor.jpg"
+              src="https://raw.githubusercontent.com/sureshsingh80413-sudo/Mamathas-homeopathic-clinic/main/IMG-20261229-WA0008.jpg"
               alt="Dr. Mamatha - BHMS, MD (Homeo)"
               className="h-auto w-full rounded-3xl border-4 border-white object-cover shadow-2xl shadow-emerald-600/20"
             />
