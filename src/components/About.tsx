@@ -33,7 +33,7 @@ export default function About() {
 
           <div className="mt-6 overflow-hidden rounded-3xl shadow-xl">
             <img
-              src="https://raw.githubusercontent.com/sureshsingh80413-sudo/Mamathas-homeopathic-clinic/main/IMG-20261230-WA0007.jpg"
+              src="https://raw.githubusercontent.com/sureshsingh80413-sudo/Mamathas-homeopathic-clinic/main/IMG-20261229-WA0009.jpg"
               alt="Dr. Mamatha consulting a patient"
               className="h-auto w-full object-cover"
             />
