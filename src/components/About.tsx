@@ -33,9 +33,43 @@ export default function About() {
 
           <div className="mt-6 overflow-hidden rounded-3xl shadow-xl">
             <img
-              src="/clinic.jpg"
+              src="https://raw.githubusercontent.com/sureshsingh80413-sudo/Mamathas-homeopathic-clinic/main/IMG-20261230-WA0007.jpg"
               alt="Dr. Mamatha consulting a patient"
               className="h-auto w-full object-cover"
             />
           </div>
-          <p className="mt-2 text-center text-xs text-gray-500">One-to
+          <p className="mt-2 text-center text-xs text-gray-500">One-to-one personal consultation with every patient</p>
+
+          <p className="mt-5 text-lg leading-relaxed text-gray-600">
+            {CLINIC.doctor} believes that true healing treats the person, not
+            just the disease. With {CLINIC.qualification.toLowerCase()} and 13
+            years of clinical experience, she has helped over 5000 patients
+            find lasting relief — from stubborn skin conditions to hormonal
+            imbalances — without the burden of side effects.
+          </p>
+          <p className="mt-4 leading-relaxed text-gray-600">
+            Patients know her for patiently listening to their full history,
+            explaining their condition in simple words, and standing by them
+            through every step of recovery.
+          </p>
+
+          <div className="mt-8 space-y-5">
+            {HIGHLIGHTS.map(({ icon: Icon, title, text }) => (
+              <div key={title} className="flex gap-4">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600">
+                  <Icon className="h-5 w-5" />
+                </span>
+                <div>
+                  <h3 className="font-semibold text-gray-900">{title}</h3>
+                  <p className="mt-0.5 text-sm leading-relaxed text-gray-600">
+                    {text}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
