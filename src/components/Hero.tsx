@@ -33,6 +33,16 @@ export default function Hero() {
             <span className="text-emerald-600">Without Side Effects</span>
           </h1>
 
+          <div className="mx-auto mt-8 max-w-sm">
+            <img
+              src="/doctor.jpg"
+              alt="Dr. Mamatha - BHMS, MD (Homeo)"
+              className="h-auto w-full rounded-3xl border-4 border-white object-cover shadow-2xl shadow-emerald-600/20"
+            />
+            <p className="mt-3 text-sm font-semibold text-gray-700">Dr. Mamatha — BHMS, MD (Homeo)</p>
+            <p className="text-xs text-gray-500">13 Years of Clinical Experience</p>
+          </div>
+
           <p className="mt-5 mx-auto max-w-xl text-lg leading-relaxed text-gray-600">
             By {CLINIC.doctor} — {CLINIC.qualification} | {CLINIC.experience}.
             Safe, effective homeopathy for skin, hair, hormones, allergies and
